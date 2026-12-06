@@ -58,3 +58,17 @@ Screenshots and command outputs are stored in the lab's screenshots folder.
 - Switches: Cisco IOL Layer 2
 - Protocol: Rapid PVST+
 - Project: Network Security Engineer Home Lab
+
+  ## 9. Screenshots
+
+### Before Failure
+![STP Before Failure](../screenshots/01-stp-before-failure.png)
+
+### During Failure
+![STP During Failure](../screenshots/02-stp-during-failure.png)
+
+### After Restoration
+![STP After Restoration](../screenshots/03-stp-after-restoration.png)
+
+### Root Bridge Verification
+![STP Root Bridge](../screenshots/04-stp-root-bridge.png)

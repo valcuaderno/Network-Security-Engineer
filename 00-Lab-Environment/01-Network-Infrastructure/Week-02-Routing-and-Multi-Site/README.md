@@ -1,22 +1,32 @@
 # Week 2 – Routing and Multi-Site Connectivity
 
-## Lab Overview
+**Project:** Enterprise HQ and Branch Routing  
+**Platform:** Cisco Packet Tracer  
+**Routing Protocol:** OSPFv2  
+**OSPF Area:** Area 0  
+**Lab Type:** Personal Network Engineering Lab
 
-**Objective:** Connect HQ and two branch networks using static routing and single-area OSPF.
+---
 
-**Tool:** Cisco Packet Tracer
+## 1. Project Overview
 
-## Network Topology
+Designed and configured a simulated enterprise network connecting one headquarters and two branch offices.
 
-Three routers were configured:
+The lab demonstrates static routing, dynamic routing using OSPF, neighbor adjacency verification, route failure testing, recovery, and troubleshooting.
 
-- R1-HQ
-- R2-BRANCH1
-- R3-BRANCH2
+## 2. Network Topology
 
-A shared Ethernet WAN transit network connects all three routers.
+![OSPF Network Topology](ospf%20topology.png)
 
-## IP Addressing Plan
+### Network Devices
+
+| Device | Role | Router ID |
+|---|---|---|
+| R1-HQ | Headquarters | 1.1.1.1 |
+| R2-BRANCH1 | Branch 1 | 2.2.2.2 |
+| R3-BRANCH2 | Branch 2 | 3.3.3.3 |
+
+## 3. IP Addressing Plan
 
 | Device | Interface | IP Address |
 |---|---|---|
@@ -27,28 +37,31 @@ A shared Ethernet WAN transit network connects all three routers.
 | R3-BRANCH2 | G0/0/0 | 192.168.30.1/24 |
 | R3-BRANCH2 | G0/0/1 | 10.0.12.3/29 |
 
-## OSPF Configuration
+## 4. OSPF Configuration
 
-- Routing protocol: OSPF
 - Process ID: 1
 - Area: 0
 - R1 Router ID: 1.1.1.1
 - R2 Router ID: 2.2.2.2
 - R3 Router ID: 3.3.3.3
+- LAN interfaces configured as passive interfaces
 
-## Practical Exercises
+## 5. Technical Implementation
 
-1. Configured IP addressing on all routers.
-2. Configured and verified static routes.
-3. Replaced static routing with single-area OSPF.
-4. Verified OSPF neighbor relationships.
-5. Verified dynamically learned OSPF routes.
-6. Simulated WAN interface failure and recovery.
-7. Removed an OSPF network statement to simulate a routing advertisement fault.
-8. Restored the configuration and verified route recovery.
-9. Tested PC-to-PC connectivity across all three LANs.
+The following activities were performed:
 
-## Verification Commands
+1. Built a three-router enterprise topology.
+2. Configured LAN and WAN interface addressing.
+3. Implemented static routing.
+4. Replaced static routes with single-area OSPF.
+5. Verified OSPF neighbor relationships and learned routes.
+6. Simulated WAN interface failure.
+7. Observed OSPF adjacency loss and route withdrawal.
+8. Restored WAN connectivity.
+9. Removed an OSPF network statement to simulate an advertisement fault.
+10. Restored the configuration and verified route recovery.
+
+## 6. Verification Commands
 
 ```cisco
 show ip ospf neighbor
@@ -58,26 +71,40 @@ show ip ospf database
 show ip interface brief
 ```
 
-## Lab Results
+## 7. Test Results
 
-- OSPF neighbors successfully reached FULL state.
-- Remote LAN networks were learned through OSPF.
-- WAN failure and recovery were tested.
-- OSPF advertisement fault was introduced and corrected.
-- End-to-end PC connectivity was verified.
+| Test | Expected Result | Lab Result |
+|---|---|---|
+| OSPF neighbor formation | FULL adjacency | Successful |
+| OSPF route learning | Remote LAN routes learned | Successful |
+| WAN failure | Neighbor and route withdrawal | Tested |
+| WAN recovery | Neighbor and route restored | Tested |
+| OSPF network statement fault | Remote LAN advertisement removed | Tested |
+| PC-to-PC connectivity | End-to-end communication | Successful |
 
-## Skills Practiced
+## 8. Troubleshooting Evidence
+
+### WAN Failure
+
+![WAN Failure](during%20failure.png)
+
+### WAN Recovery
+
+![WAN Recovery](after%20failure.png)
+
+## 9. Skills Demonstrated
 
 - IPv4 addressing and subnetting
-- Static routing
-- OSPF single-area configuration
+- Static and dynamic routing
+- OSPFv2 configuration
 - OSPF neighbor troubleshooting
-- Dynamic route learning
-- Routing failure and recovery
-- Network troubleshooting
+- Routing table analysis
+- Network failure detection
+- Route withdrawal and recovery
+- End-to-end connectivity testing
 
-## Conclusion
+## 10. Conclusion
 
-This lab provided practical experience configuring and troubleshooting a multi-site routed network using Cisco Packet Tracer and OSPF.
+This project provided hands-on experience designing, configuring, testing, and troubleshooting a simulated multi-site enterprise network.
 
-All activities were performed in a personal home lab environment.
+All configurations and tests were performed in a personal Cisco Packet Tracer lab environment.

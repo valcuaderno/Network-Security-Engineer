@@ -46,3 +46,6 @@ Build and configure a segmented network using FortiGate with WAN, LAN, and DMZ i
 Completed – Practical assessment and knowledge assessment passed.
 
 Note: This is a simulated home lab, not a production deployment.
+## Network Topology
+
+![Week 5 FortiGate Enterprise Lab Topology](./Week%205%20FortiGate%20Enterprise%20Lab%20Topology.png)

@@ -82,3 +82,11 @@ A Virtual IP does not independently authorize traffic. A matching firewall polic
 ## Lab Status
 Week 6 Knowledge Assessment: PASSED – 5/5 (100%).
 
+## Network Topology
+
+![Week 6 FortiGate NAT Lab Network](./Week%206%20FortiGate%20NAT%20Lab%20Network.png)
+
+## VIP Configuration
+
+![FortiGate VIP Configuration](./VIP.png)
+

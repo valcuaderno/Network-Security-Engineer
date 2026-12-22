@@ -186,3 +186,21 @@ Add the following screenshots to this folder:
 - Successful Branch-to-HQ ping
 - Final VPN counters
 
+## 14. Lab Evidence
+
+### Network Topology
+![Week 7 IPsec VPN FortiGate Lab](Week%207%20IPsec%20VPN%20FortiGate%20Lab.png)
+
+### IPsec Tunnel Status
+![VPN Status](vpn-status.png)
+
+### Routing Fix
+![Routing Fix](routing-fix.png)
+
+### HQ to Branch Connectivity
+![HQ to Branch Ping](hq-to-branch-ping.png)
+
+### Branch to HQ Connectivity
+![Branch to HQ Ping](branch-to-hq-ping.png)
+
+
